@@ -1,7 +1,7 @@
 <h1><p align="center" font><bold>GitSkins Premium Templates (For README FILES)!</bold></p></h1>
 
 <p align="center">
-  <img src="assets/bnchvn.jpg" alt="gitskin!" width="600">
+  <img src="logo-mark.webp" alt="gitskin!" width="600">
 </p>
 
 <p align="center">
